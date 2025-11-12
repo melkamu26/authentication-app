@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125455040651",
+    "project_id": "authentication-app-melkamu",
+    "storage_bucket": "authentication-app-melkamu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125455040651:android:32588fc6a314e4766e148e",
+        "android_client_info": {
+          "package_name": "com.example.authenticatio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFgt3D2ApzCvuFAIoYGeOLewJQ605thzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
